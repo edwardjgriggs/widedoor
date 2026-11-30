@@ -18,12 +18,12 @@
     "./package.json": "./package.json"
   },
   "dependencies": {
-    "@axe-core/playwright": "4.14.0",
+    "@axe-core/playwright": "4.14.1",
     "@widedoor/core": "0.1.0",
-    "axe-core": "4.14.0",
-    "parse5": "8.0.1",
-    "playwright": "1.64.1",
-    "robots-parser": "3.0.1",
-    "undici": "8.12.3"
+    "axe-core": "4.14.1",
+    "parse5": "8.1.1",
+    "playwright": "1.65.1",
+    "robots-parser": "3.1.2",
+    "undici": "8.13.1"
   }
 }
